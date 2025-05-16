@@ -1,5 +1,3 @@
-# Part One - Ideation
-
 ## Why I Created Mealer
 
 Ever since I started spending more time with my boyfriend in Toronto, I have been eating out at restaurants _much more_ than I ever have. An unexpected consequence of this is that I started appreciating good food a lot more, effectively skyrocketing my desire to have peak. Therefore, deciding with my boyfriend what to eat in Toronto, who has even higher expectations than I do, can be challenging.
