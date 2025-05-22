@@ -14,4 +14,5 @@ The first release of Mealer will be the simplest possible implementation of the 
 
 ## Possible Architecture
 
-![image](https://github.com/user-attachments/assets/e83a71cf-ec06-417d-b94c-a66bf362cf68)
+![image](https://github.com/user-attachments/assets/e2793c5c-cb01-4b66-8c97-b0910667255d)
+
