@@ -1,6 +1,6 @@
 ## Why I Created Mealer
 
-Ever since I started spending more time with my boyfriend in Toronto, I have been eating out at restaurants _much more_ than I ever have. An unexpected consequence of this is that I started appreciating good food a lot more, effectively skyrocketing my desire to have peak. Therefore, deciding with my boyfriend what to eat in Toronto, who has even higher expectations than I do, can be challenging.
+Ever since I started spending more time with my boyfriend in Toronto, I have been eating out at restaurants _much more_ than I ever have. An unexpected consequence of this is that my desire to have peak food with him grew. However, always having peak food can be a challenge.
 
 _Why?_ You might ask. Well, we only want to get food that we know we will like, but we do not trust apps like Google Maps and UberEats to help us find good food, especially hidden gems. If we want peak food, then we either return to restaurants we know will be peak or try restaurants that are highly recommended by people who share the cultural background of the cuisine. Even then, it's hard to track all of these restaurants and choose between several good options over time.
 
