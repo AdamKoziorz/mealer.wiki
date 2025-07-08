@@ -22,6 +22,9 @@ Despite the popularity of React Router, I have decided to go with TanStack Route
 
 Both very highly reputable and trusted libraries that will make developing complex forms with input validation much easier. I don't imagine my application will be very form heavy, but there will definitely be some forms and I want to be prepared!
 
+#### A note on Unopinionated Frameworks
+
+You will notice that I have chosen to figure out which libraries to use and make work together as opposed to using an opinionated framework like NextJS or Remix. The simple reason why I went the unopinionated route is because I believe this would throw me deeper into the deep end, which is where I personally believe I am going to learn the most. The more research that I need to do to set something up, the better. 
 
 ## Implementation Time Frame
 
