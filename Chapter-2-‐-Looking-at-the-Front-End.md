@@ -31,7 +31,7 @@ You will notice that I have chosen to figure out which libraries to use and make
 Honestly, this was one of the most daunting things to figure out, considering that I know from personal experience how much developer experience (DX) hinges on the way a project is organized. I wanted to structure my folders in such a way that maximizes maintainability and extensibility, and was the most intuitive for me. After some trial-and-error (especially with combining TanStack Router's file-based routing with a feature-sliced architecture), I landed on the following setup: 
 
 <br>
-<img width="600" alt="image" src="https://github.com/user-attachments/assets/d9946351-5022-477c-a502-ccefc96852f2"/>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/d3b90be3-4386-4edf-9343-a8d18d54a067" />
 <br>
 <br>
 
