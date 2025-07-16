@@ -26,6 +26,19 @@ Both very highly reputable and trusted libraries that will make developing compl
 
 You will notice that I have chosen to figure out which libraries to use and make work together as opposed to using an opinionated framework like NextJS or Remix. The simple reason why I went the unopinionated route is because I believe this would throw me deeper into the deep end, which is where I personally believe I am going to learn the most. The more research that I need to do to set something up, the better. 
 
+## Folder Structuring
+
+Honestly, this was probably one of the most daunting things to figure out, considering that the developer experience (DX) is so dependent on how well this is set up. After some struggle (especially with figuring out how to best use TanStack Router's file-based routing with a feature sliced approach), I landed upon the following setup: 
+
+<br>
+<img width="600" alt="image" src="https://github.com/user-attachments/assets/d9946351-5022-477c-a502-ccefc96852f2"/>
+<br>
+<br>
+
+I am a really big fan of this approach because it forces me to establish how this app will provide value to users in layers. This approach will enable effective colocation of my files and make my repository not just maintainable but extensible. I even recently configured ESLint to block imports that break this layering, and it really forces me to think in this approach and help me establish when I might need to refactor things later in the future.  Within these folders, I will have all my typical files like hooks, components, and more. At least for now, I do not intend to create folders for these things unless there is great mental benefits in doing so.
+
+At the end of the day, I believe that any time spent on figuring out where certain things are in a repository is wasted time.
+
 ## Implementation Time Frame
 
 With my full time work, it is definitely challenging to get started on the actual development of this app. However, figuring out the tech stack and libraries that I wanted to use was a major bottleneck, as I wanted to really do my research and not regret what I choose later on. Furthermore, as somebody that never really developed something of this calibre before, I didn't exactly realize how many "moving parts" there are to a fully featured production-grade app. Now, it is simply straight coding from here on out. My hope is that I am able to get a very rough UI implemented by the end of July, and then attach this to some sort of rough back end by the end of August. My schedule is as follows:
