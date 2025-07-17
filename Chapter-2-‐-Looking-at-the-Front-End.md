@@ -33,6 +33,8 @@ Honestly, this was one of the most daunting things to figure out, considering th
 <br>
 <img width="600" alt="image" src="https://github.com/user-attachments/assets/cb2838f7-651b-4e7a-bcaa-b79821093988" />
 <br>
+(graphic made by me - feel free to use)
+<br>
 <br>
 
 I am a really big fan of this approach because it forces me to think in terms of application layers and user value. It naturally supports colocation, which is a huge benefit to me. I even recently configured ESLint to block imports that violate this layering, which I know will help me notice in the future when some refactoring may be in order.
