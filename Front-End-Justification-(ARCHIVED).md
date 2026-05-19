@@ -46,15 +46,3 @@ I am a really big fan of this approach because it forces me to think in terms of
 Looking back, my biggest mistake with this project so far was overengineering the folder structure before implementing basic functionality. I fell into the trap of planning every file and folder I _might_ need instead of what I currently need. I realize that without a foundation to build on, those decisions may not always be the most optimal.
 
 That being said, I am really happy that I did spend a good amount of time thinking about the folder structure. While individual files (with some exceptions) and individual folders are absolutely not necessary right now, having the aforementioned approach established will help me develop this app at a much quicker pace.
-
-## Implementation Time Frame
-
-With my full time work, it is definitely challenging to get started on the actual development of this app. However, figuring out the tech stack and libraries that I wanted to use was a major bottleneck, as I wanted to really do my research and not regret what I choose later on. Furthermore, as somebody that never really developed something of this calibre before, I didn't exactly realize how many "moving parts" there are to a fully featured production-grade app. Now, it is simply straight coding from here on out. My hope is that I am able to get a very rough UI implemented by the end of July, and then attach this to some sort of rough back end by the end of August. My schedule is as follows:
-
-* Week One: Set up TanStack Router and React Query, learn more about these libraries
-* Week Two: Attach the Map UI to a fake back-end, implement some very basic CRUD functionality (here)
-* Week Three: App State Management with Zustand, make it look prettier
-* Week Four: Add more data fields for a "Restaurant", and create a form
-* Weeks Five and Beyond to be determined...
-
-Expect some pushes to this remote repository soon!
